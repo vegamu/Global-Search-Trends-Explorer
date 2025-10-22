@@ -1,0 +1,5 @@
+{
+  "name": "Global Search Trends Explorer",
+  "description": "An application to explore trending search keywords and topics for various subjects across different countries and timeframes, powered by Gemini.",
+  "requestFramePermissions": []
+}
